@@ -92,7 +92,6 @@ iwbs <- function(formula,
       sds = sds,
       keep_cols = names(keep_cols[keep_cols]),
       terms = mt,
-      \
       avg_instability = mean(stability_scores)
     ),
     class = "iwbs"
